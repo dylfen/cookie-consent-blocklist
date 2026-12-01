@@ -198,6 +198,7 @@ cmp-assets.pubtech.ai
 cmp.quantcast.com
 cmp.railmagazine.com
 cmp.rayo.dk
+funnel.rdem-systems.com
 mpock.refurbed.dk
 consent2.rheinische-anzeigenblaetter.de
 consent.samtyk.com
