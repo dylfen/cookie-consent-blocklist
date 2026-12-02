@@ -50,6 +50,7 @@ static-cmp22.ciaopeople.it
 cc.cdn.civiccomputing.com
 config.clym-widget.net
 cmp.computerworld.pl
+privacy.condenastdigital.com
 consens.conlabz.de
 mgr.consensu.org
 quantcast.mgr.consensu.org
