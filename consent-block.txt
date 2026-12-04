@@ -7,6 +7,7 @@ script.cookiewow.com
 api.concord.tech
 *.cptn.co
 *.cmp.usercentrics.eu
+app.prive.eu
 *.consentify.app
 *.containers.piwik.pro
 *.cookielaw.org
