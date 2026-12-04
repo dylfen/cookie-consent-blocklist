@@ -1,4 +1,4 @@
-*-cdn.consentmanager.net
+*.consentmanager.net
 *.clym-sdk.net
 *.cmp.m10s.io
 *.cmp.usercentrics.eu
