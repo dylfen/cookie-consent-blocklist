@@ -2,6 +2,7 @@
 *.clym-sdk.net
 *.cmp.m10s.io
 api.concord.tech
+*.cptn.co
 *.cmp.usercentrics.eu
 *.consentify.app
 *.containers.piwik.pro
