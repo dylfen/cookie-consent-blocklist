@@ -1,18 +1,12 @@
-*.consentmanager.net
 *.clym-sdk.net
-cdn.userdatatrust.com
-cdn.privacytools.com.br
-g.ezodn.com
 *.cmp.m10s.io
-script.cookiewow.com
-api.concord.tech
-*.cptn.co
 *.cmp.usercentrics.eu
-app.prive.eu
 *.consentify.app
+*.consentmanager.net
 *.containers.piwik.pro
 *.cookielaw.org
 *.cookiepro.com
+*.cptn.co
 *.delivery.consentmanager.net
 *.gatekeeperconsent.com
 *.gdpr-banner.awsmpsa.com
@@ -57,6 +51,7 @@ static-cmp22.ciaopeople.it
 cc.cdn.civiccomputing.com
 config.clym-widget.net
 cmp.computerworld.pl
+api.concord.tech
 privacy.condenastdigital.com
 consens.conlabz.de
 mgr.consensu.org
@@ -66,6 +61,7 @@ cdn.consentbit.com
 cmp.consentik.com
 wix.consentik.com
 consentio.cz
+app.consently.net
 cdn.consentmanager.net
 delivery.consentmanager.net
 cdn.consentmo.com
@@ -97,6 +93,7 @@ cdn.cookiescan.com
 cdn.cookiesuit.com
 cdn.cookietractor.com
 cdn-eu.cookietractor.com
+script.cookiewow.com
 cmp.courrierinternational.com
 cz-cdn.com
 consent.dadoslegais.com
@@ -113,6 +110,7 @@ cmp.dreamplusgames.com
 consent.cookiebot.com-v2.edgekey.net
 cmp.eick.it
 cookie-consent.etisalat.ae
+g.ezodn.com
 static.fastcmp.com
 cookie-consent.festo.com
 cmp.finn.no
@@ -199,6 +197,8 @@ consent.prismamedia.com
 testcdn.priv.center
 sdk.privacy-center.org
 cdn.privacy-mgmt.com
+cdn.privacytools.com.br
+app.prive.eu
 cookies.pro-idea.cz
 consent.prointernet.com
 cookies.ptj.de
@@ -261,6 +261,8 @@ app.trustworks.io
 ucookie.com.tr
 cmp.uniconsent.com
 cookies.unidadeditorial.es
+cdn.userdatatrust.com
+app.userguard.io
 cmp.vizus.cz
 cookie.vrt.be
 consent.wegotthiscovered.com
@@ -270,5 +272,3 @@ cookie.wieni.be
 eurocookie.galilcloud.wixapps.net
 consent.yahoo.com
 consent-cdn.zeit.de
-app.userguard.io
-app.consently.net
