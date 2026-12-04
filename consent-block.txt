@@ -1,5 +1,6 @@
 *.consentmanager.net
 *.clym-sdk.net
+cdn.userdatatrust.com
 *.cmp.m10s.io
 script.cookiewow.com
 api.concord.tech
