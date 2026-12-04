@@ -1,6 +1,7 @@
 *.consentmanager.net
 *.clym-sdk.net
 cdn.userdatatrust.com
+cdn.privacytools.com.br
 g.ezodn.com
 *.cmp.m10s.io
 script.cookiewow.com
