@@ -237,6 +237,7 @@ termsbox.com
 cdn.termsfeedtag.com
 consent.thecountrysmallholder.com
 consent.thegreatoutdoorsmag.com
+sourcepoint.theguardian.com
 consent-manager.thenextweb.com
 cmp.cdn.thesun.co.uk
 cmp.cdn.thesun.ie
