@@ -4,8 +4,6 @@
 *.consentify.app
 *.consentmanager.net
 *.containers.piwik.pro
-*.cookielaw.org
-*.cookiepro.com
 *.cptn.co
 *.delivery.consentmanager.net
 *.gatekeeperconsent.com
@@ -51,6 +49,7 @@ static-cmp22.ciaopeople.it
 cc.cdn.civiccomputing.com
 config.clym-widget.net
 cdn.cookielaw.org
+cookie-cdn.cookiepro.com
 cmp.computerworld.pl
 api.concord.tech
 privacy.condenastdigital.com
