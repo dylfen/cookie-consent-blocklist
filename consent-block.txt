@@ -13,7 +13,8 @@
 *.ketchcdn.com
 *.ketchjs.com
 *.mgr.consensu.org
-*.onetrust.com
+privacyportal.onetrust.com
+geolocation.onetrust.com
 *.piwik.pro
 *.priv.center
 *.usercentrics.eu
