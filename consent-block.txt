@@ -50,6 +50,7 @@ cdn-cookieyes.com
 static-cmp22.ciaopeople.it
 cc.cdn.civiccomputing.com
 config.clym-widget.net
+cdn.cookielaw.org
 cmp.computerworld.pl
 api.concord.tech
 privacy.condenastdigital.com
