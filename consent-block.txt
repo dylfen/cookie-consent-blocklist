@@ -12,6 +12,7 @@ privacy.cptn.co
 *.delivery.consentmanager.net
 *.gatekeeperconsent.com
 *.gdpr-banner.awsmpsa.com
+*.consent.flowconsent.com
 *.hs-banner.com
 *.hs-scripts.com
 ketchcdn.com
