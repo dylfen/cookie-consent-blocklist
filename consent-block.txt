@@ -5,8 +5,7 @@ pro.cmp.m10s.io
 web.cmp.usercentrics.eu
 app.usercentrics.eu
 app.eu.usercentrics.eu
-cname.consentframework.com
-*.consentify.app
+app.consently.net
 *.consentmanager.net
 *.containers.piwik.pro
 privacy.cptn.co
