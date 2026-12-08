@@ -2,6 +2,7 @@
 dev.cmp.m10s.io
 pre.cmp.m10s.io
 pro.cmp.m10s.io
+web.cmp.usercentrics.eu
 *.cmp.usercentrics.eu
 *.consentify.app
 *.consentmanager.net
