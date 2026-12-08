@@ -14,7 +14,8 @@ privacy.cptn.co
 *.gdpr-banner.awsmpsa.com
 *.hs-banner.com
 *.hs-scripts.com
-*.ketchcdn.com
+ketchcdn.com
+ketchjs.com
 *.ketchjs.com
 *.mgr.consensu.org
 privacyportal.onetrust.com
