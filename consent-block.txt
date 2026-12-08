@@ -21,6 +21,7 @@ geolocation.onetrust.com
 consent.23g.io
 cmp.actiview.de
 privacy.advancelocal.com
+app.secureprivacy.ai
 cookies.ae-webdesign.com
 cookie.aerostatonet.it
 hrabos-gdpr.aira.cz
