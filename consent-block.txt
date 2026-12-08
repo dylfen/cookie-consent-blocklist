@@ -4,6 +4,7 @@ pre.cmp.m10s.io
 pro.cmp.m10s.io
 web.cmp.usercentrics.eu
 app.usercentrics.eu
+app.eu.usercentrics.eu
 *.consentify.app
 *.consentmanager.net
 *.containers.piwik.pro
