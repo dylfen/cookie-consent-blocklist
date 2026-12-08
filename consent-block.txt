@@ -5,10 +5,11 @@ pro.cmp.m10s.io
 web.cmp.usercentrics.eu
 app.usercentrics.eu
 app.eu.usercentrics.eu
+cname.consentframework.com
 *.consentify.app
 *.consentmanager.net
 *.containers.piwik.pro
-*.cptn.co
+privacy.cptn.co
 *.delivery.consentmanager.net
 *.gatekeeperconsent.com
 *.gdpr-banner.awsmpsa.com
@@ -21,7 +22,6 @@ privacyportal.onetrust.com
 geolocation.onetrust.com
 *.piwik.pro
 *.priv.center
-*.usercentrics.eu
 consent.23g.io
 cmp.actiview.de
 privacy.advancelocal.com
