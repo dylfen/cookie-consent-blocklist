@@ -1,4 +1,4 @@
-*.clym-sdk.net
+widget.clym-sdk.net
 dev.cmp.m10s.io
 pre.cmp.m10s.io
 pro.cmp.m10s.io
