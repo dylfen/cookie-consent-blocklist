@@ -1,6 +1,3 @@
-Expanding on:
-[PatrickHeneise/cookie-consent-blocklist](https://github.com/PatrickHeneise/cookie-consent-blocklist)
-
 This list can be used to block cookie banner popup on DNS level, so you don’t need Adblock software. 
 The list should work with AdGuardHome, Pi-Hole, Blocky, Ferrous DNS and probably more :)
 
