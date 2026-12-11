@@ -1,3 +1,4 @@
+ot.www.cloudflare.com
 *.consentmanager.net
 *.containers.piwik.pro
 *.delivery.consentmanager.net
