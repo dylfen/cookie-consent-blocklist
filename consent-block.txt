@@ -1,4 +1,3 @@
-ot.www.cloudflare.com
 *.consentmanager.net
 *.containers.piwik.pro
 *.delivery.consentmanager.net
@@ -17,6 +16,8 @@ cookies.ae-webdesign.com
 cookie.aerostatonet.it
 hrabos-gdpr.aira.cz
 cdn.ampproject.org
+crta.and.co.uk
+cc.anytrack.de
 sp.api.no
 appconsent.io
 ucm.ardentprivacy.ai
@@ -35,11 +36,15 @@ cmp.bonniernews.se
 api.bontii.dk
 mydatascript.bubbleup.com
 consent.canalboat.co.uk
+cb-mms.carbuyer.co.uk
 cscript-cdn-irl.cassiecloud.com
 cscript-irl.cassiecloud.com
 cdn-cookieyes.com
 static-cmp22.ciaopeople.it
 cc.cdn.civiccomputing.com
+privacy.claytonhomes.com
+ot.www.cloudflare.com
+d2eucw4fxv7nil.cloudfront.net
 widget.clym-sdk.net
 config.clym-widget.net
 cmp.computerworld.pl
@@ -48,6 +53,7 @@ privacy.condenastdigital.com
 consens.conlabz.de
 mgr.consensu.org
 quantcast.mgr.consensu.org
+uniconsent.mgr.consensu.org
 consent.studio
 cdn.consentbit.com
 cmp.consentik.com
@@ -62,8 +68,12 @@ cpm.consentric.io
 cpm.sandbox.consentric.io
 cookie.consents.app
 cdn.consentstack.io
+cookiemanager1.contentforces.com
+cookie-bar.conversionbear.com
 lib.cooki.fi
 cdn.cookie-script.com
+cookie.marketing
+cookie.support
 consent.cookiebot.com
 consentcdn.cookiebot.com
 consent.cookiebot.eu
@@ -95,6 +105,7 @@ compliance.datacamp.com
 api.consentjs.datagrail.io
 cmp.datasign.co
 cmpv2.dba.dk
+macaron-cookie-data.decms.eu
 cmp.deondernemer.nl
 cpm.dgconsent.de
 consent.digiapi.com
@@ -106,6 +117,7 @@ cmp.eick.it
 cookie-consent.etisalat.ae
 g.ezodn.com
 static.fastcmp.com
+privacy.fcbcookies.cat
 cookie-consent.festo.com
 cmp.finn.no
 app.fitconsent.com
@@ -120,7 +132,9 @@ cookiebanner.gepruefter-webshop.de
 app.getconzent.com
 gettermscmp.com
 cookies.giant.cz
+cookies.giphy.com
 www.googletagmanager.com
+conso.gransnet.com
 cdn.gravito.net
 cmp.graziadaily.co.uk
 whisky.gumlet.io
@@ -132,9 +146,13 @@ tracking.idenyt.dk
 cmp.idg.pl
 onetrust.techservices.illinois.edu
 cmp.impress.co.jp
+cookieapi.incomit.dk
+cookieapi2.incomit.dk
 cmp.infopro-digital.com
 consensu.infor.pl
+cookiebot.inkarnate.com
 cmp.inmobi.com
+gdpr.internetbrands.com
 privacy-cdn.a.intuit.com
 qlog-deny-gdpr-consent-prd.a.intuit.com
 cdn.iubenda.com
@@ -159,6 +177,7 @@ cmp.lemonde.fr
 cmp.lepoint.fr
 consent.lifetouch.com
 consent.lifetouch.com^
+cookies.lmt.lv
 dev.cmp.m10s.io
 pre.cmp.m10s.io
 pro.cmp.m10s.io
@@ -170,6 +189,7 @@ consent.nationalworld.com
 cmp.nature.com
 cmp-static.nature.com
 cmp.netzwelt.de
+ccpa-script.psg.nexstardigital.net
 consent.nitrocnct.com
 cookies.nos.nl
 cmp.nouvelobs.com
@@ -178,6 +198,7 @@ cmp.onepeloton.com
 cdn-apac.onetrust.com
 geolocation.onetrust.com
 privacyportal.onetrust.com
+cookiemanager.onm.de
 cdn.opencmp.net
 cmp.osano.com
 cmpv2.ostdeutscheallgemeine.com
@@ -188,6 +209,7 @@ cmp.pcwelt.de
 cmpv2.pcworld.com
 cmp.pcworld.pl
 consent.pdf24.org
+cookie.pearshealthcyber.com
 cdn.cookie.pii.ai
 cmp.playpilot.co
 cmp.playpilot.com
@@ -218,12 +240,14 @@ cdn-prod.securiti.ai
 sst.seniorshop.dk
 cmp.setupcmp.com
 cmp.seznam.cz
+gdpr-api.sharethis.com
 consent.shutterfly.com
 cmp.sibbo.net
 cmp.sirdata.io
 gtm.skisport.dk
 assets.cookies.skoda-auto.com
 cmp.soundis.gr
+ccpa.sp-prod.net
 gdpr-tcfv2.sp-prod.net
 notice.sp-stage.net
 cmp.springer.com
@@ -263,6 +287,7 @@ app.trustworks.io
 ucookie.com.tr
 cmp.uniconsent.com
 cookies.unidadeditorial.es
+smarteucookiebanner.upsell-apps.com
 app.usercentrics.eu
 app.eu.usercentrics.eu
 web.cmp.usercentrics.eu
