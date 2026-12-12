@@ -1,5 +1,6 @@
 *.consentmanager.net
 *.containers.piwik.pro
+cp.networkworld.com
 *.delivery.consentmanager.net
 *.gatekeeperconsent.com
 *.gdpr-banner.awsmpsa.com
