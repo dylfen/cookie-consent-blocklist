@@ -9,6 +9,7 @@
 *.mgr.consensu.org
 *.piwik.pro
 *.priv.center
+cdn.snigelweb.com
 consent.23g.io
 cmp.actiview.de
 privacy.advancelocal.com
