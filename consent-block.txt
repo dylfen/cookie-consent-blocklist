@@ -4,9 +4,9 @@ cp.networkworld.com
 cmpv2.networkworld.com
 *.delivery.consentmanager.net
 *.gatekeeperconsent.com
-*.gdpr-banner.awsmpsa.com
+*.gdpr-banner.awsmpsa.com 
 *.hs-banner.com
-*.hs-scripts.com
+js.hs-scripts.com
 *.ketchjs.com
 *.mgr.consensu.org
 *.piwik.pro
