@@ -31,6 +31,7 @@ consent.badoo.com
 cookies.bakehouse.at
 gdpr.api.bcdn.jp
 consent.berliner-kurier.de
+consentmanager.mgr.consensu.org
 bigidcmp.cloud
 cmpv2.bilbasen.dk
 cookiecontrol.bleau.dk
