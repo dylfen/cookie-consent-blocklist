@@ -205,6 +205,8 @@ cmp.nouvelobs.com
 consent.cmp.oath.com
 cmp.onepeloton.com
 cdn-apac.onetrust.com
+cdn-au.onetrust.com
+cdn-eu.onetrust.com
 geolocation.onetrust.com
 privacyportal.onetrust.com
 cookiemanager.onm.de
