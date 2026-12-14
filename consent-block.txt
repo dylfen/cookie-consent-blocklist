@@ -11,6 +11,7 @@ js.hs-scripts.com
 *.mgr.consensu.org
 *.piwik.pro
 *.priv.center
+production-cmp.isgprivacy.cbsi.com
 cdn.snigelweb.com
 consent.23g.io
 cmp.actiview.de
