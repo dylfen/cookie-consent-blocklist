@@ -180,6 +180,7 @@ cdn.kookiok.com
 ss.lampeshop.dk
 cmp.lavie.fr
 cdn.lawwwing.com
+v1.api.service.cmp.usercentrics.eu
 gdpr.laxd.com
 cookies.leadplace.fr
 cookies.leavening.com
