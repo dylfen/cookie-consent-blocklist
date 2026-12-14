@@ -3,6 +3,7 @@
 cp.networkworld.com
 cmpv2.networkworld.com
 *.delivery.consentmanager.net
+cc.cdn.civiccomputing.com
 *.gatekeeperconsent.com
 *.gdpr-banner.awsmpsa.com 
 *.hs-banner.com
