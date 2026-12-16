@@ -5,7 +5,11 @@ cdn.clarip.com
 cdn.cookie-script.com
 cdn.consentaur.com
 ad.adverticum.net
+cdn.cookiesaur.com
+cdn.cookiepal.io
 cdn.cookiehub.eu
+cdn.cookiesuit.com
+cdn.cookietractor.com
 cdn.appconsent.io
 cdn.consentmanager.net
 ccm19.webhome.at
