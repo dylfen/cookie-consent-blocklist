@@ -268,7 +268,6 @@ cmp.lemonde.fr
 cookies.lenus.io
 cmp.lepoint.fr
 consent.lifetouch.com
-consent.lifetouch.com^
 cookies.lmt.lv
 cmpv2.m3.se
 dev.cmp.m10s.io
