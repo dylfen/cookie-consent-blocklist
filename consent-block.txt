@@ -3,6 +3,10 @@
 *.delivery.consentmanager.net
 *.gatekeeperconsent.com
 *.gdpr-banner.awsmpsa.com
+compliance-pack.carlsberggroup.com
+compliance.digitalestates.dk
+consensu.incdn.pl
+consent.cmp.oath.com
 *.hs-banner.com
 *.ketchjs.com
 *.mgr.consensu.org
