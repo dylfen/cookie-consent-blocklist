@@ -1,6 +1,7 @@
 cookies.ringier.ro
 assets.cookieseal.com
 ad.adverticum.net
+ccm.beemo.eu
 chs03.cookie-script.com
 cache.consentframework.com
 consent.app.cookieinformation.com
