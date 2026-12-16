@@ -8,6 +8,7 @@ chs03.cookie-script.com
 cache.consentframework.com
 consent.app.cookieinformation.com
 apiv2.mento.club
+cdn-ukwest.onetrust.com
 app.secureprivacy.ai
 acookies.com
 consent.cookiebot.com
