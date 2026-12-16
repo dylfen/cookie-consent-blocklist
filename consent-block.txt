@@ -1,6 +1,8 @@
 cookies.ringier.ro
 assets.cookieseal.com
+ccm.npo.nl
 ad.adverticum.net
+ccm19.webhome.at
 ccm.beemo.eu
 chs03.cookie-script.com
 cache.consentframework.com
@@ -16,6 +18,7 @@ cp.networkworld.com
 cmpv2.networkworld.com
 *.delivery.consentmanager.net
 cc.cdn.civiccomputing.com
+ccpa.sp-prod.net
 *.gatekeeperconsent.com
 *.gdpr-banner.awsmpsa.com 
 *.hs-banner.com
