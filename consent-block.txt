@@ -1,5 +1,6 @@
 chs03.cookie-script.com
 consent.app.cookieinformation.com
+apiv2.mento.club
 acookies.com
 consent.cookiebot.com
 consentcdn.cookiebot.com
