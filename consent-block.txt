@@ -1,5 +1,6 @@
 chs03.cookie-script.com
 consent.app.cookieinformation.com
+acookies.com
 consent.cookiebot.com
 consentcdn.cookiebot.com
 *.consentmanager.net
