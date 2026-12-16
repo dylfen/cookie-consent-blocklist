@@ -1,3 +1,14 @@
+consent.aktuality.sk
+consent.badoo.com
+gdprcdn.b-cdn.net
+cookie-consent.aliorbank.pl
+consent.aponet.de
+consent.app-simple.de
+gdpr.apps.isenselabs.com
+cookie.avada.io
+gdpr.avente.cz
+cookies.avrotros.nl
+consent.backenmachtgluecklich.de
 *.consentmanager.net
 *.containers.piwik.pro
 *.delivery.consentmanager.net
