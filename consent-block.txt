@@ -2,6 +2,7 @@ cookies.ringier.ro
 assets.cookieseal.com
 ccm.npo.nl
 ad.adverticum.net
+cdn.appconsent.io
 ccm19.webhome.at
 ccm.beemo.eu
 chs03.cookie-script.com
