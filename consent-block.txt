@@ -8,6 +8,7 @@
 *.mgr.consensu.org
 *.piwik.pro
 *.priv.center
+cdn.cookie.pii.ai
 acookies.com
 ad.adverticum.net
 analytics-consent-manager.azureedge.net
