@@ -8,6 +8,7 @@
 *.mgr.consensu.org
 *.piwik.pro
 *.priv.center
+ccm.commercers-solutions.de
 consent-sync.costco.ca
 cdn.cookie.pii.ai
 acookies.com
