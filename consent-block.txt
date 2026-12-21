@@ -10,6 +10,12 @@
 *.priv.center
 *.privacy-mgmt.com
 *.stape.net
+tagmanager.andsafe.de 
+tagmanager.hammacher.com
+tagmanager.meh.com 
+tagmanager.morningsave.com
+tagmanager.sidedeal.com
+tagmanager.sparkassen-direkt.de
 a02342.alloaadvertiser.com
 a02342.andoveradvertiser.co.uk
 a02342.ardrossanherald.com
