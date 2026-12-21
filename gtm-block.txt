@@ -5,6 +5,9 @@ gtm-server.healthline.com
 gtm-tagging.bose.ca
 gtm-tagging.bose.co.jp
 gtm-tagging.bose.co.nz
+gg.vevor.es 
+gg.vevor.it 
+gg.vevor.com
 gtm-tagging.bose.co.uk
 gtm-tagging.bose.com
 gtm-tagging.bose.com.au
