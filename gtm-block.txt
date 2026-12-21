@@ -4,6 +4,11 @@ gtm-server-dc-prod-616252006136.us-central1.run.app
 gss.qualescegliere.it
 gss.rodakorset.se
 gtag.bancadelpiemonte.it
+gtm.actic.se
+gtm.aeroflowurology.com
+gtm.africasafaritrips.com
+gtm.afrikasafariurlaub.de
+gtm.ahlsell.fi
 gtag.goldinga.lt
 gtm-server.healthline.com
 gtm-tagging.bose.ca
