@@ -474,7 +474,7 @@ gtm.astoreo.ua
 gtm.avtokampi.si
 gtm.bagarenochkocken.se
 gtm.bakerenogkokken.no
-gtm.bakken.dk/
+gtm.bakken.dk
 gtm.beaniesflavourco.co.uk
 gtm.bedandhome.gr
 gtm.berg.com
