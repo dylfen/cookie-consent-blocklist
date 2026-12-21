@@ -11,7 +11,7 @@ consent.watchliveformula1.com
 *.piwik.pro
 *.priv.center
 *.privacy-mgmt.com
-eua.stape.net
+*.stape.net
 consent.doktoronline.no 
 consent.klikk.no
 consent.noz.de
