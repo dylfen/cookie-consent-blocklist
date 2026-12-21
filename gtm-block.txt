@@ -5,6 +5,9 @@ gss.qualescegliere.it
 gss.rodakorset.se
 gtag.bancadelpiemonte.it
 gtm.actic.se
+gtm.cpapsupplies.com
+gtm.csencorsi.it
+gtm.cultuurondervuur.nl
 gtm.asmana.it
 gtm.astoreo.cz
 gtm.astoreo.hu
