@@ -1,7 +1,11 @@
 *.consentmanager.net
-gg.vevor.es 
-gg.vevor.it 
+gg.vevor.es
+gg.vevor.it
 gg.vevor.com
+gss.qualescegliere.it
+gss.rodakorset.se
+gtag.bancadelpiemonte.it
+gtag.goldinga.lt
 *.containers.piwik.pro
 *.delivery.consentmanager.net
 *.gatekeeperconsent.com
