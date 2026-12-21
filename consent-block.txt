@@ -1,4 +1,9 @@
 *.consentmanager.net
+gtm.actic.se
+gtm.aeroflowurology.com
+gtm.africasafaritrips.com
+gtm.afrikasafariurlaub.de
+gtm.ahlsell.fi
 gg.vevor.es
 gg.vevor.it
 gg.vevor.com
