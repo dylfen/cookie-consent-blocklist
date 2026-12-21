@@ -1,3 +1,4 @@
+consent.watchliveformula1.com
 *.consentmanager.net
 *.containers.piwik.pro
 *.delivery.consentmanager.net
