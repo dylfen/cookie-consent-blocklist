@@ -5,6 +5,16 @@ gss.qualescegliere.it
 gss.rodakorset.se
 gtag.bancadelpiemonte.it
 gtm.actic.se
+gtm.asmana.it
+gtm.astoreo.cz
+gtm.astoreo.hu
+gtm.astoreo.pl
+gtm.astoreo.sk
+gtm.astoreo.ua
+gtm.avtokampi.si
+gtm.beaniesflavourco.co.uk
+gtm.bedandhome.gr
+gtm.bswhealth.com
 gtm.aeroflowurology.com
 gtm.africasafaritrips.com
 gtm.afrikasafariurlaub.de
