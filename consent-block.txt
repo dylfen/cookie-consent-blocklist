@@ -1,5 +1,6 @@
 ccm.npo.nl
 consent.watchliveformula1.com
+cdn.privacymgmt.com
 *.consentmanager.net
 *.containers.piwik.pro
 *.delivery.consentmanager.net
