@@ -1,4 +1,7 @@
 *.consentmanager.net
+gg.vevor.es 
+gg.vevor.it 
+gg.vevor.com
 *.containers.piwik.pro
 *.delivery.consentmanager.net
 *.gatekeeperconsent.com
