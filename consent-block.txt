@@ -8,6 +8,7 @@
 *.mgr.consensu.org
 *.piwik.pro
 *.priv.center
+*.privacy-mgmt.com
 consent.doktoronline.no 
 consent.klikk.no
 consent.noz.de
