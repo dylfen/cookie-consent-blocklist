@@ -8,6 +8,14 @@
 *.mgr.consensu.org
 *.piwik.pro
 *.priv.center
+consent.doktoronline.no 
+consent.klikk.no
+consent.noz.de
+consent.shz.de
+consent.tv2.no
+consent.up.welt.de
+conso.gransnet.com
+privacy.autovia.sk
 acookies.com
 ad.adverticum.net
 analytics-consent-manager.azureedge.net
