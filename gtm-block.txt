@@ -1,6 +1,10 @@
 # TODO: Remove GTM domains from consent-block.txt to this file, then combined file is easy to create.
 www.googletagmanager.com
 gtm-server-dc-prod-616252006136.us-central1.run.app
+gss.qualescegliere.it
+gss.rodakorset.se
+gtag.bancadelpiemonte.it
+gtag.goldinga.lt
 gtm-server.healthline.com
 gtm-tagging.bose.ca
 gtm-tagging.bose.co.jp
