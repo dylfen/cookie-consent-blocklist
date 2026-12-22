@@ -10,6 +10,14 @@
 *.priv.center
 *.privacy-mgmt.com
 *.stape.net
+gdprcdn.b-cdn.net 
+privacy-cdn.a.intuit.com 
+privacy-cdn.e2e.a.intuit.com 
+privacy.infoelba.org 
+sdk.consent.in 
+www.cookieconsent.at 
+www.cookieconsent.com 
+www.termsfeed.com
 cookie-consent-endpoint.remopercussion.workers.dev
 cookieconsent.herrundfraupixel.de 
 cookie-consent.iametza.eus
