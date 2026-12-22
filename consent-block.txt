@@ -13,6 +13,7 @@
 cdn.cookieconsent.sk
 assets.cookieconfirm.com
 consentcdn.cookiebot.eu
+consent.cookiebot.com
 app.cookieshero.com
 cmp.cookietrust.io
 c.jewishmuseum.cz
