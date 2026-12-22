@@ -10,6 +10,7 @@
 *.priv.center
 *.privacy-mgmt.com
 *.stape.net
+cdn.cookieconsent.sk
 assets.cookieconfirm.com
 app.cookieshero.com
 tagmanager.andsafe.de
