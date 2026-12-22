@@ -12,6 +12,7 @@
 *.stape.net
 cdn.cookieconsent.sk
 assets.cookieconfirm.com
+consentcdn.cookiebot.eu
 app.cookieshero.com
 cmp.cookietrust.io
 c.jewishmuseum.cz
