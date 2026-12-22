@@ -17,7 +17,7 @@ jobs:
           fetch-depth: 0 
 
       - name: Merge consent-block.txt and 
-        run: cat consent-block.txt gtm-block.txt > gtm-block.txt
+        run: cat consent-block.txt gtm-block.txt > consent+gtm-block.txt
 
       - name: Commit & Push changes
         uses: actions-js/push@master
