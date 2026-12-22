@@ -13,6 +13,7 @@
 cdn.cookieconsent.sk
 assets.cookieconfirm.com
 app.cookieshero.com
+cmp.cookietrust.io
 c.jewishmuseum.cz
 tagmanager.andsafe.de
 tagmanager.hammacher.com
