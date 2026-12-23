@@ -10,6 +10,7 @@
 *.priv.center
 *.privacy-mgmt.com
 *.stape.net
+sgtm.indeed.com
 msr.sportano.bg
 msr.sportano.cz
 msr.sportano.de
