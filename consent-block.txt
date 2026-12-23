@@ -10,6 +10,11 @@
 *.priv.center
 *.privacy-mgmt.com
 *.stape.net
+a.gezondheidaanhuis.nl 
+cat.diil.ee 
+cat.enefit.ee 
+cat.telia.ee 
+cat.telia.fi
 a.kik.at 
 a.kik.cz 
 a.kik.de 
