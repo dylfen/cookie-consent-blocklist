@@ -10,6 +10,7 @@
 *.priv.center
 *.privacy-mgmt.com
 *.stape.net
+static-cmp22.ciaopeople.it
 gdpr-api.tester.nen.cz
 gdpr.avakin.life
 gdpr.bonniernews.se
