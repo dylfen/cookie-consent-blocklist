@@ -10,6 +10,16 @@
 *.priv.center
 *.privacy-mgmt.com
 *.stape.net
+a.kik.at 
+a.kik.cz 
+a.kik.de 
+a.kik.hu 
+a.kik.nl 
+a.kik.pl 
+a.kik.pt 
+a.kik.ro 
+a.kik-shop.bg 
+a.kik-textilien.sk
 cdn.cookiefacil.com.br
 cdn.cookies.dponet.com.br
 cdn-cookieyes.com 
