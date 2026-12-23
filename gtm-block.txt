@@ -1,4 +1,14 @@
 # TODO: Remove GTM domains from consent-block.txt to this file, then combined file is easy to create.
+a.kik.at 
+a.kik.cz 
+a.kik.de 
+a.kik.hu 
+a.kik.nl 
+a.kik.pl 
+a.kik.pt 
+a.kik.ro 
+a.kik-shop.bg 
+a.kik-textilien.sk
 g.escooterclinic.co.uk
 g.pepegames.io
 g.vecteezy.com
