@@ -1,4 +1,17 @@
 # TODO: Remove GTM domains from consent-block.txt to this file, then combined file is easy to create.
+gtm-huubxgq5dq-lz.a.run.app 
+gtm.meuble-house.fr
+gtm.obamacare-registration.org
+gtm.revive-eo.com 
+gtm-site.mlabs.com.br
+gtm.sokken-online.nl 
+gtm.sos-spares.com
+gtm.sparda-bw.de 
+gtm-ss.adidas.ua
+gtmss.eco-matrace.cz 
+gtm-tagging-1.mtu.edu 
+gtm-tagging-p.zoetis.com
+gts.gokick.com
 data.ameropa.de 
 cloud-tags-server.range.com
 dagcp.dierapotheker.be
