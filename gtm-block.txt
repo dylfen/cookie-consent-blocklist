@@ -1,4 +1,9 @@
 # TODO: Remove GTM domains from consent-block.txt to this file, then combined file is easy to create.
+a.gezondheidaanhuis.nl 
+cat.diil.ee 
+cat.enefit.ee 
+cat.telia.ee 
+cat.telia.fi
 a.kik.at 
 a.kik.cz 
 a.kik.de 
