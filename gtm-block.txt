@@ -1,4 +1,5 @@
 # TODO: Remove GTM domains from consent-block.txt to this file, then combined file is easy to create.
+sgtm.indeed.com
 msr.sportano.bg
 msr.sportano.cz
 msr.sportano.de
