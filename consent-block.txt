@@ -10,6 +10,8 @@
 *.priv.center
 *.privacy-mgmt.com
 *.stape.net
+data.ameropa.de 
+cloud-tags-server.range.com
 dagcp.dierapotheker.be
 dagcp.dierapotheker.nl
 coleta-autoridade.cursosdoportal.com.br 
