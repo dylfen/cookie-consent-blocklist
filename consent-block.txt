@@ -10,6 +10,13 @@
 *.priv.center
 *.privacy-mgmt.com
 *.stape.net
+msr.sportano.bg
+msr.sportano.cz
+msr.sportano.de
+msr.sportano.hu
+msr.sportano.lt
+msr.sportano.sk
+msr.sportano.ua
 measure.frigidaire.ca 
 measure.gonitro.com 
 measure.goodjobs.eu 
