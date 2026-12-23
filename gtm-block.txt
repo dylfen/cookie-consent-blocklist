@@ -1,4 +1,11 @@
 # TODO: Remove GTM domains from consent-block.txt to this file, then combined file is easy to create.
+msr.sportano.bg
+msr.sportano.cz
+msr.sportano.de
+msr.sportano.hu
+msr.sportano.lt
+msr.sportano.sk
+msr.sportano.ua
 measure.frigidaire.ca 
 measure.gonitro.com 
 measure.goodjobs.eu 
