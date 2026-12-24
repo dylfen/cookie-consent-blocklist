@@ -13,6 +13,9 @@
 *.securiti.ai
 cdn.consent.simplecommerce.app
 cdn.consent.hr
+cdn-prod.eu.securiti.ai
+cdn-prod.securiti.ai
+cdn-app6.securiti.ai
 cdn-app6.securiti.ai
 cdn-app5.securiti.ai
 cdn-app2.securiti.ai
