@@ -11,6 +11,7 @@
 *.privacy-mgmt.com
 *.stape.net
 c.denik.cz
+adconsent.de
 sgtm.indeed.com
 msr.sportano.bg
 msr.sportano.cz
