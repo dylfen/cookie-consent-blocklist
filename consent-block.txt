@@ -11,6 +11,7 @@
 *.privacy-mgmt.com
 *.stape.net
 *.securiti.ai
+cdn.veloconsent.com
 cdn.katla.app
 cdn.consent.simplecommerce.app
 cdn.consent.hr
