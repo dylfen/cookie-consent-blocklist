@@ -11,6 +11,7 @@
 *.privacy-mgmt.com
 *.stape.net
 *.securiti.ai
+cdn.consent.hr
 cdn-app6.securiti.ai
 cdn-app5.securiti.ai
 cdn-app2.securiti.ai
