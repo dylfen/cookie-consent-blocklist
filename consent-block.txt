@@ -11,6 +11,8 @@
 *.privacy-mgmt.com
 *.stape.net
 *.securiti.ai
+cmp.veconinter.com
+cmp.oakland-consent.onconcourse.com
 cdn.websitepolicies.io
 cdnapp.websitepolicies.com
 cdn.veloconsent.com
