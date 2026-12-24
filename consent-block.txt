@@ -11,6 +11,8 @@
 *.privacy-mgmt.com
 *.stape.net
 *.securiti.ai
+cdn.websitepolicies.io
+cdnapp.websitepolicies.com
 cdn.veloconsent.com
 cdn.katla.app
 cdn.consent.simplecommerce.app
