@@ -11,6 +11,10 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+ccm19.deinetuer.de 
+ccm19.hatraco.net 
+ccm19.mindpark.at 
+ccm19.solidconcept.de
 5f3c395.ccm19.de
 app.themis-technology.com
 pdpa.thaiware.site
