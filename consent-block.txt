@@ -11,6 +11,7 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+consentementrecolter.com
 consent.api.osano.com
 ccm19.deinetuer.de 
 ccm19.hatraco.net 
