@@ -11,6 +11,7 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+app.themis-technology.com
 pdpa.thaiware.site
 a.gezondheidaanhuis.nl
 a.kik-shop.bg
