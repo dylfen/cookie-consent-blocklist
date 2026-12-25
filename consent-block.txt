@@ -11,6 +11,7 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+consent.api.osano.com
 ccm19.deinetuer.de 
 ccm19.hatraco.net 
 ccm19.mindpark.at 
