@@ -11,6 +11,7 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+cdn.privacy.paramount.com
 cdn.oursprivacy.com
 cdn.dkonsent.com
 cdn.complyauto.com
