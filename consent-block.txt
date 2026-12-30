@@ -11,6 +11,8 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+cdn.cookieplus.com
+cc.elkjop.app
 analytics.aleris.no
 analytics.autofixer.com
 analytics.autofixer.es
