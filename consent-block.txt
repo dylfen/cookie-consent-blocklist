@@ -11,6 +11,10 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+cdn.zulubet.com
+cookieconsent.dfikir.com
+cookieconsent.komm.one
+dat.zl.lv
 complianz.rubyseven.com
 app.cookie-lista.cloud
 cdn.registroconsensi.it
