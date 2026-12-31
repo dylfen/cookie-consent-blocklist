@@ -11,6 +11,10 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+complianz.rubyseven.com
+app.cookie-lista.cloud
+cdn.registroconsensi.it
+cdn.wisc.cloud
 cdn.cookieplus.com
 cc.elkjop.app
 analytics.aleris.no
