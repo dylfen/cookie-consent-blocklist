@@ -11,6 +11,8 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+adtech.vivimedia.it
+insight.postnord.com
 cdn-api-cmp.becompliance.com
 cdn.zulubet.com
 cookieconsent.dfikir.com
