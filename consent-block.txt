@@ -11,6 +11,7 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+cloud.ccm19.de
 cmp.viactiv.de
 cmp.webtru.cloud-circus.com
 consent.directtextilestore.com
