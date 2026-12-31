@@ -11,6 +11,17 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+cmp.viactiv.de
+cmp.webtru.cloud-circus.com
+consent.directtextilestore.com
+cookiecomply.edotto.com
+cookiefacile.comunefacile.eu
+cookies.traveltech.es
+ctfs.ceskatelevize.cz
+privacy-proxy.usercentrics.eu
+webcmp.uni-graz.at
+cdn.cpex.cz
+web.eu1.cmp.usercentrics.eu
 api.bisquito.com
 cmp.clubmagellano.it
 cmp.dermasence.com
