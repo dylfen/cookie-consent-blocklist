@@ -11,6 +11,16 @@
 *.privacy-mgmt.com
 *.securiti.ai
 *.stape.net
+api.bisquito.com
+cmp.clubmagellano.it
+cmp.dermasence.com
+cmp.ecommweb.co.uk
+cmp.forexvps.net
+cmp.koop.cz
+cmp.optad360.io
+cmp.pollyart.eu
+cmp.prisa.com
+cmp-sp.lvz-auktion.de
 adtech.vivimedia.it
 insight.postnord.com
 cdn-api-cmp.becompliance.com
